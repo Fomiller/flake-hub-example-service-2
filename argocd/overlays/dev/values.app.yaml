@@ -4,4 +4,4 @@
 # every promotion; the value here is only what the first sync runs.
 
 image:
-  tag: 0.1.0@sha256:3343de437a705050ce6c2897ef84f8ab97aac5f55b06454891c77923f42fdb75
+  tag: 0.1.1@sha256:4b6307a30672b107dbaeca1c74cb3a7821ff4579db0d48ab9a7c3bd754d03147
