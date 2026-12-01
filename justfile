@@ -10,6 +10,8 @@ default:
     @just --list --unsorted
 
 import? 'just/golden.just'
+import? 'just/service.just'
+import? 'just/infra.just'
 import? 'just/docs.just'
 
 # ===== ADD YOUR OWN IMPORTS AND RECIPES BELOW THIS LINE — preserved across regeneration =====
