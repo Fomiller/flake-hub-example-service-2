@@ -28,9 +28,3 @@ plan-all:
 apply-all:
     doppler run --name-transformer tf-var -- \
     terragrunt --non-interactive stack run --tf-path terraform --working-dir {{infraDir}} apply
-
-docs:
-    mdbook serve docs --open
-
-docs-build:
-    mdbook build docs
