@@ -15,12 +15,6 @@ fetch:
 generate:
     nix run .#generate
 
-build:
-    go build -o bin/ ./src/...
-
-test:
-    go test ./src/... -race -cover
-
 plan-all:
     doppler run --name-transformer tf-var -- \
     terragrunt stack run --tf-path terraform --working-dir {{infraDir}} plan
